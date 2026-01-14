@@ -1,0 +1,20 @@
+# Node / Frontend
+health-tracker/node_modules/
+health-tracker/dist/
+health-tracker/.env
+
+# Java / Backend
+health-tracker-backend/target/
+health-tracker-backend/*.log
+health-tracker-backend/.mvn/wrapper/maven-wrapper.jar
+health-tracker-backend/data/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
