@@ -1,4 +1,4 @@
-﻿package com.healthtracker.controller;
+package com.healthtracker.controller;
 import com.healthtracker.entity.FastingLog;
 import com.healthtracker.repository.FastingLogRepository;
 import org.springframework.beans.factory.annotation.Autowired;

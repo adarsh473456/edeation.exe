@@ -1,4 +1,4 @@
-﻿package com.healthtracker.repository;
+package com.healthtracker.repository;
 
 import com.healthtracker.entity.FoodItem;
 import org.springframework.data.jpa.repository.JpaRepository;

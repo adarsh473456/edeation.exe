@@ -1,4 +1,4 @@
-﻿package com.healthtracker.controller;
+package com.healthtracker.controller;
 import com.healthtracker.entity.Goals;
 import com.healthtracker.repository.GoalsRepository;
 import org.springframework.beans.factory.annotation.Autowired;

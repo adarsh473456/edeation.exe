@@ -1,4 +1,4 @@
-﻿package com.healthtracker.controller;
+package com.healthtracker.controller;
 import com.healthtracker.entity.WeightLog;
 import com.healthtracker.repository.WeightLogRepository;
 import org.springframework.beans.factory.annotation.Autowired;

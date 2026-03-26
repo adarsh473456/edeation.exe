@@ -1,0 +1,1203 @@
+﻿
+> [ERROR] 
+COMPILATION ERROR : 
+  [INFO] ------------
+---------------------
+---------------------
+-------
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[2,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[6,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[2,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[6,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[2,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[6,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[2,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[6,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[1,10]
+ class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+  [INFO] 68 errors 
+  [INFO] ------------
+---------------------
+---------------------
+-------
+  [INFO] ------------
+---------------------
+---------------------
+------------------
+  [INFO] BUILD 
+FAILURE
+  [INFO] ------------
+---------------------
+---------------------
+------------------
+> [ERROR] Failed to 
+execute goal org.apac
+he.maven.plugins:mave
+n-compiler-plugin:3.1
+3.0:compile 
+(default-compile) on 
+project health-tracke
+r-backend: 
+Compilation failure: 
+Compilation failure: 
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[2,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/FastingLogCont
+roller.java:[6,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[2,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/GoalsControlle
+r.java:[6,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[2,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/UserProfileCon
+troller.java:[6,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[2,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/cont
+roller/WeightLogContr
+oller.java:[6,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FastingLogRepo
+sitory.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/FoodRepository
+.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/GoalsRepositor
+y.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/MealRepository
+.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[1,10]
+ class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementLogR
+epository.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/SupplementRepo
+sitory.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[1,1] illegal 
+character: '\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[1,10] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[3,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[4,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/UserRepository
+.java:[5,1] class, 
+interface, enum, or 
+record expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[1,1] 
+illegal character: 
+'\ufeff'
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[1,10] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[3,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[4,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] /E:/DSATM/b
+ody/health-tracker-ba
+ckend/src/main/java/c
+om/healthtracker/repo
+sitory/WeightLogRepos
+itory.java:[5,1] 
+class, interface, 
+enum, or record 
+expected
+> [ERROR] -> [Help 1]
+> [ERROR] 
+> [ERROR] To see the 
+full stack trace of 
+the errors, re-run 
+Maven with the -e 
+switch.
+> [ERROR] Re-run 
+Maven using the -X 
+switch to enable 
+full debug logging.
+> [ERROR] 
+> [ERROR] For more 
+information about 
+the errors and 
+possible solutions, 
+please read the 
+following articles:
+> [ERROR] [Help 1] ht
+tp://cwiki.apache.org
+/confluence/display/M
+AVEN/MojoFailureExcep
+tion
+
+
